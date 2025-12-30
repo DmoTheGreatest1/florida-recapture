@@ -1,0 +1,1 @@
+The purpose of this initiative is to provide a voluntary, non-regulatory, documentation-first standard for verifying asset custody and condition, enabling lawful recovery and return of idle value through accountable, American-based human verification within existing statutory authority.
